@@ -12,7 +12,7 @@ O sistema calcula um **score de compatibilidade** entre cada estudante e cada va
 - Sofia Lacorti Oliveira - 24.2.8081
 - Luan Henrique Pais - 24.2.8118
 - Luiz Otávio Carvalho Souza - 24.2.8061
-- Fabian Giovanna Marcolino dos Santos 24.2.8130
+- Fabian Giovanna Marcolino dos Santos - 24.2.8130
 
 ## Link do site hospedado
 
