@@ -8,6 +8,11 @@ O ConetaAI funciona como um "match" entre estudantes e vagas de estágio. A empr
 
 O sistema calcula um **score de compatibilidade** entre cada estudante e cada vaga (curso, habilidades, localização, modalidade e disponibilidade) e usa esse score para ordenar o que cada lado vê. Os dois lados curtem um ao outro: quando o estudante curte a vaga **e** a empresa curte o estudante para aquela vaga, acontece o **match** e os dois passam a conversar por um chat.
 
+## Integrantes do grupo
+Sofia Lacorti Oliveira - 24.2.8081
+Luan Henrique Pais - 24.2.8118
+Luiz Otávio Carvalho Souza - 24.2.8061
+
 ## Link do site hospedado
 
 O site foi hospedado tanto o front-end quanto o back-end e o banco de dados utilizando três sites para hospedar: Render, Netlify e Neon. Segue o link para acesso:
@@ -18,7 +23,7 @@ https://lovely-daffodil-fdc398.netlify.app/
 ## Vídeo de apresentação
 
 <!-- Troque COLE-O-LINK-AQUI pelo endereço do vídeo (YouTube, Google Drive, etc.). -->
-Assista ao vídeo de apresentação do projeto: [COLE-O-LINK-AQUI](COLE-O-LINK-AQUI)
+Assista ao vídeo de apresentação do projeto: https://youtu.be/UDBLvnQn6n4
 
 ## Requisitos (regras de negócio)
 
